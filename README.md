@@ -22,6 +22,7 @@ The wallpapers of the Mars theme, made for the project.
 | `visor.jpg` | Visor |
 | `phobos-rise.jpg` | Phobos rise, as a screen print |
 | `colony-at-dusk.jpg` | Colony at dusk, as a clear-line comic |
+| `deus-ubique.jpg` | Deus Ubique: a cross on the flank of Olympus Mons, the sun behind it |
 | `contours-valles.jpg` | Contours of Valles Marineris |
 | `halftone.jpg` | Halftone print of the Tharsis volcanoes |
 
@@ -31,7 +32,8 @@ The wallpapers of the Mars theme, made for the project.
   Visor, Contours and Halftone. The scripts that draw them are in [`src/`](src).
 - **Rendered from NASA data:** Olympus Mons (relief), Shield, Contours and Halftone use the Mars
   Global Surveyor MOLA elevation data, which is public domain.
-- **Made with an image model, then upscaled:** Olympus Mons, Phobos rise and Colony at dusk.
+- **Made with an image model, then upscaled:** Olympus Mons, Phobos rise, Colony at dusk and
+  Deus Ubique.
   Olympus Mons was redrawn from the MOLA render.
 
 ## Licence
