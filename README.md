@@ -26,6 +26,11 @@ The wallpapers of the Mars theme, made for the project.
 | `contours-valles.jpg` | Contours of Valles Marineris |
 | `halftone.jpg` | Halftone print of the Tharsis volcanoes |
 
+## Other themes
+
+[`defaults/`](defaults) holds the first wallpaper of every other theme in Mars, with its
+[credits](defaults/README.md). A `-depth.png` file is its picture's depth map.
+
 ## How they were made
 
 - **Drawn with code:** Olympus Mons (relief), Heat Ray, Cowl, Destination, Shield, Red Weed,
