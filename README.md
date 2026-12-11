@@ -28,8 +28,8 @@ The wallpapers of the Mars theme, made for the project.
 
 ## Other themes
 
-[`defaults/`](defaults) holds the first wallpaper of every other theme in Mars, with its
-[credits](defaults/README.md). A `-depth.png` file is its picture's depth map.
+The first wallpaper of every other theme in Mars, with its credits and depth map, is on the
+[`defaults` branch](https://github.com/marsian83/mars-wallpapers/tree/defaults/defaults).
 
 ## How they were made
 
